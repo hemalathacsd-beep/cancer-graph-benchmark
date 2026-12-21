@@ -1,0 +1,13 @@
+model,hidden,params_THOR
+MLP,256,6402
+FT-Transformer,64,70082
+GE-MLP,128,6018
+GCN,128,3202
+GraphSAGE,64,3138
+GAT,128,3462
+GT-TConv,64,6408
+GT-kNN,128,268418
+GT-random,128,268418
+GT-global,128,268418
+GT-self,64,68674
+GT-TConv (transductive),128,12808

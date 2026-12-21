@@ -1,0 +1,5 @@
+dataset,key,n,features,positives,positive_rate,missing_cells,real,note
+Thoracic Surgery (lung cancer),THOR,470,22,70,14.9,0,True,"real, lung cancer, one-year mortality after lung resection"
+Wisconsin Breast Cancer (WDBC),WDBC,569,30,212,37.3,0,True,real clinical (fine-needle aspirate features)
+Breast Cancer Coimbra,COIM,116,9,64,55.2,0,True,"real, breast cancer from routine blood analysis"
+Cervical Cancer Risk Factors,CCRF,835,28,54,6.5,1757,True,"real hospital records, missing values, highly imbalanced"
